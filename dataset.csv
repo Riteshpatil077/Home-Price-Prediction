@@ -1,0 +1,11 @@
+Location,Area,NumberOfRooms,Price
+Downtown,1200,2,500000
+Downtown,1500,3,650000
+Suburb,1800,4,450000
+Suburb,2000,4,500000
+Rural,2500,5,400000
+Downtown,1100,2,480000
+Suburb,1600,3,420000
+Rural,3000,5,450000
+Downtown,1400,3,600000
+Suburb,1900,4,480000
